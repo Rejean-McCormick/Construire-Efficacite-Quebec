@@ -1,0 +1,52 @@
+# Référentiel des principes directeurs
+
+Les 25 premiers principes sont reconstruits à partir de la synthèse initiale; les suivants correspondent aux ajouts de la conversation. À développer avec définitions, conditions, limites et preuves.
+
+- **PRI-001** — Partir des besoins réels, non des produits à vendre.
+- **PRI-002** — Distinguer utilisation productive, protectrice et pertes évitables.
+- **PRI-003** — Ne pas confondre réduction des dépenses et efficacité.
+- **PRI-004** — Évaluer coûts et bénéfices à l’échelle de la société et dans le temps.
+- **PRI-005** — Distinguer complexité réelle, protectrice et artificielle.
+- **PRI-006** — Collecter et valider l’information à la source.
+- **PRI-007** — Ne pas redemander les données déjà disponibles sans raison.
+- **PRI-008** — Standardiser les structures, définitions et unités.
+- **PRI-009** — Éliminer les intermédiaires sans valeur proportionnée.
+- **PRI-010** — Représenter les connaissances sémantiquement lorsque pertinent.
+- **PRI-011** — Capitaliser les connaissances validées et leur provenance.
+- **PRI-012** — Automatiser les opérations déjà déterminées et autorisées.
+- **PRI-013** — Utiliser l’IA en périphérie, non comme dépendance du noyau.
+- **PRI-014** — Préserver l’autonomie et la résilience.
+- **PRI-015** — Certifier les compétences indépendamment du mode d’apprentissage.
+- **PRI-016** — Découvrir et mobiliser les compétences existantes.
+- **PRI-017** — Préserver le jugement humain là où il apporte une valeur.
+- **PRI-018** — Assurer supervision, recours et traitement des anomalies.
+- **PRI-019** — Faire évoluer les lois démocratiquement à partir des conséquences.
+- **PRI-020** — Consolider les acquis plutôt que reproduire la dette institutionnelle.
+- **PRI-021** — Préserver les capacités productives dans le temps.
+- **PRI-022** — Mutualiser les fonctions lorsque les bénéfices sont démontrés.
+- **PRI-023** — Préserver la souveraineté et la maîtrise des infrastructures.
+- **PRI-024** — Construire, qualifier, démontrer puis généraliser.
+- **PRI-025** — Faire de la qualité de vie la finalité.
+- **PRI-026** — Réduire les coûts de la participation démocratique en mutualisant des infrastructures permanentes, sécurisées et accessibles.
+- **PRI-027** — Transformer les résultats de l’IA en connaissances durables et vérifiables.
+- **PRI-028** — Organiser l’apprentissage récursif : Know → Choose → Act → Remember.
+- **PRI-029** — Rapprocher les activités productives des ressources énergétiques disponibles lorsque cela réduit les coûts globaux.
+- **PRI-030** — Adapter les charges informatiques flexibles aux variations de la production énergétique.
+- **PRI-031** — Valoriser les sous-produits énergétiques, notamment la chaleur.
+- **PRI-032** — Adapter la connectivité aux besoins réels plutôt qu’imposer une infrastructure uniforme.
+- **PRI-033** — Préserver et réutiliser le capital matériel avant qu’il ne se dégrade.
+- **PRI-034** — Développer les infrastructures en partenariat avec les communautés concernées.
+- **PRI-035** — Faire évoluer les projets progressivement, à partir de capacités et de résultats démontrés.
+- **PRI-036** — Préserver et diffuser les innovations individuelles afin qu’elles deviennent des acquis collectifs.
+- **PRI-037** — Reconnaître les créateurs et faire émerger les contributions pertinentes par l’évaluation des pairs compétents.
+- **PRI-038** — Dépasser les frontières géographiques et linguistiques dans la mutualisation des connaissances.
+- **PRI-039** — Mutualiser les fonctions organisationnelles communes entre institutions autonomes.
+- **PRI-040** — Permettre aux contributions individuelles de gagner progressivement en légitimité.
+- **PRI-041** — Réduire les barrières financières et temporelles à la certification des compétences.
+- **PRI-042** — Constituer un patrimoine documentaire opérationnel, structuré et vérifiable.
+- **PRI-043** — Assurer l’interopérabilité sans imposer l’uniformité institutionnelle.
+- **PRI-044** — Faciliter la portabilité internationale des compétences et des connaissances.
+- **PRI-045** — Privilégier les mécanismes déterministes de production linguistique lorsque leur couverture le permet.
+- **PRI-046** — Évaluer la répartition sociale des gains de productivité.
+- **PRI-047** — Dimensionner les infrastructures informatiques selon les besoins réels et leur évolution.
+- **PRI-048** — Réduire le bruit informationnel et le coût de découverte des contributions pertinentes.

@@ -1,0 +1,3 @@
+# Contribuer au corpus
+
+Préserver les identifiants. Ajouter des idées en documentant leur provenance et en les reliant aux chapitres. Toute correction importante doit être consignée dans CHANGELOG ou registre de traçabilité. Les propositions de l’auteur ne doivent pas être présentées comme des faits établis; les chiffres illustratifs doivent être signalés. Ne pas publier de données personnelles ou de contenus confidentiels. Ne pas reproduire des documents tiers au-delà de ce qui est autorisé. Maintenir la distinction entre réformes et technologies, et exclure les contenus narratifs du manuscrit. Utiliser Markdown UTF-8. Les fichiers de chapitre sont des plans et notes, non des textes définitifs.
